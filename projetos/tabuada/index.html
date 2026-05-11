@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabuada</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/scripts.js" defer></script>
+  </head>
+  <body>
+    <h2>Digite o numero e confirme para gerar uma tabuada</h2>
+    <form id="form-container">
+      <div class="form-control">
+        <label for="number">Tabuada do:</label>
+        <input type="number" id="number" name="number" placeholder="ex: 3" />
+      </div>
+      <div class="form-control">
+        <label for="reach">Multiplicar ate:</label>
+        <input type="number" id="reach" name="reach" placeholder="ex: 10" />
+      </div>
+      <input type="submit" value="Calcular" />
+    </form>
+    <div id="multiplication-table">
+      <h2 id="multiplication-title">Tabuada do numero: <span></span></h2>
+      <div id="multiplication-operations">
+        <p>Informe um numero para calcular a tabuada</p>
+      </div>
+    </div>
+  </body>
+</html>
