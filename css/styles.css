@@ -90,7 +90,7 @@ header {
 
 #inicio {
   height: 100vh;
-  background: url(/img/bb.jpg) center/cover no-repeat;
+  background: url(../img/bb.jpg) center/cover no-repeat;
   position: relative;
   display: flex;
   justify-content: center;
@@ -389,15 +389,15 @@ h1 {
 }
 
 #tabuada {
-  background-image: url(/img/tabuada.webp);
+  background-image: url(../img/tabuada.webp);
 }
 
 #gerador {
-  background-image: url(/img/gerador-qrcode.webp);
+  background-image: url(../img/gerador-qrcode.webp);
 }
 
 #todo {
-  background-image: url(/img/todo.webp);
+  background-image: url(../img/todo.webp);
 }
 
 .projeto_img {
