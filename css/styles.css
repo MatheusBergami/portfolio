@@ -400,6 +400,10 @@ h1 {
   background-image: url(../img/todo.webp);
 }
 
+#reactForm {
+  background: linear-gradient(135deg, #61dafb, #1e293b);
+}
+
 .projeto_img {
   background-position: center;
   background-size: cover;
